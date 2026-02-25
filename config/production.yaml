@@ -1,0 +1,13 @@
+# Production environment overrides
+environment: production
+debug: false
+
+queue:
+  url: redis://production-redis:6379
+  worker_count: 10
+
+api:
+  rate_limit: 500
+
+logging:
+  level: WARNING

@@ -1,0 +1,12 @@
+# Staging environment overrides
+environment: staging
+debug: true
+
+queue:
+  url: redis://staging-redis:6379
+
+api:
+  rate_limit: 200
+
+logging:
+  level: DEBUG

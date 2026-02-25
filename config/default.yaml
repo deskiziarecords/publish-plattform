@@ -1,0 +1,48 @@
+# Default configuration for Omni-Publish Automation
+environment: development
+debug: true
+
+# Queue settings
+queue:
+  type: redis
+  url: redis://localhost:6379
+  max_size: 1000
+  worker_count: 5
+
+# Platform settings
+platforms:
+  twitter:
+    enabled: true
+    character_limit: 280
+  facebook:
+    enabled: true
+    character_limit: 63206
+  medium:
+    enabled: true
+  substack:
+    enabled: false
+  github:
+    enabled: true
+  huggingface:
+    enabled: true
+
+# Content settings
+content:
+  max_image_size: 5 # MB
+  supported_formats:
+    - markdown
+    - html
+    - text
+    - image/jpeg
+    - image/png
+
+# API settings
+api:
+  host: 0.0.0.0
+  port: 8000
+  rate_limit: 100 # requests per minute
+
+# Logging
+logging:
+  level: INFO
+  format: json
